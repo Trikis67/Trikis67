@@ -53,19 +53,19 @@ El cliente escribe «hola», elige servicio, día y hora, y la cita queda en el 
 
 `Node.js` `WhatsApp Cloud API` `Google Calendar API`
 
-### 🛍️ [El Rack de las Playeras](https://elrackdelasplayerasgt.lat) · tienda en línea con panel
-Catálogo de playeras con filtros por marca y talla, carrito que arma el pedido por WhatsApp y un [panel de administración](https://github.com/Trikis67/catalogo) para subir productos con varias fotos y tallas.
+### 🧴 [Olorosos](https://trikis67.github.io/perfumes/) · tienda de perfumes con panel
+Tienda de perfumes originales en **frasco completo o decant**: filtros por marca, familia de aroma y precio, carrito que arma el pedido con los **datos de entrega** y lo manda por WhatsApp, y su propio **panel de administración**. **[Ver la tienda →](https://trikis67.github.io/perfumes/)** · [Código](https://github.com/Trikis67/perfumes)
 
-<p align="center"><img src="anim/rack.svg" alt="Animación de la tienda: carrito y pedido por WhatsApp" width="100%"></p>
+<p align="center"><img src="anim/olorosos.svg" alt="Recorrido por Olorosos: abrir un perfume, elegir decant de 5 ml, agregarlo al carrito y llenar los datos de entrega" width="100%"></p>
 
-`JavaScript` `Supabase` `GitHub Pages`
+`Vite` `JavaScript` `Supabase` `GitHub Pages`
 
 ### 🛠 [Este portafolio · Taller 3D](https://github.com/Trikis67/portafolio)
-Un taller en 3D con Three.js donde el scroll guía la cámara por cada sección. Tiene cinco mundos (taller, cine, computadora 2000, hacker y oeste), cada uno con su intro, sus sonidos y su ropa para el perro del logo. **[Visitarlo →](https://trikis.nl)**
+Un taller en 3D con Three.js donde el scroll guía la cámara por **7 capítulos**, como las secciones de un periódico. Tiene **nueve mundos** (taller, cine, computadora 2000, hacker, oeste y más), cada uno con su intro, sus sonidos y su ropa para el perro del logo. Los proyectos se abren en un visor con **clips de cómo funcionan**. **[Visitarlo →](https://trikis.nl)**
 
-<p align="center"><img src="anim/portafolio.svg" alt="Animación de mi portafolio pasando por sus cinco mundos: taller, cine, computadora, hacker y oeste" width="100%"></p>
+<p align="center"><img src="anim/portafolio.svg" alt="Animación de mi portafolio pasando por algunos de sus mundos: taller, cine, computadora, hacker y oeste" width="100%"></p>
 
-`Three.js` `JavaScript` `Web Audio`
+`Three.js` `Vite` `JavaScript` `Web Audio`
 
 ## 🧰 Stack
 
