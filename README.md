@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://trikis.nl"><img src="https://img.shields.io/badge/Portafolio-trikis.nl-9c4a1a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio"></a>
-  <a href="https://radar.trikis.nl"><img src="https://img.shields.io/badge/Triki_Radar-en_vivo-1f6b3c?style=for-the-badge&logo=vercel&logoColor=white" alt="Triki Radar en vivo"></a>
-  <a href="mailto:gabrielsolis8002@icloud.com"><img src="https://img.shields.io/badge/Escr%C3%ADbeme-correo-2a1c0f?style=for-the-badge&logo=maildotru&logoColor=white" alt="Correo"></a>
+  <a href="https://trikis.nl"><img src="https://img.shields.io/badge/Portafolio-trikis.nl-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio"></a>
+  <a href="https://radar.trikis.nl"><img src="https://img.shields.io/badge/Triki_Radar-en_vivo-2b2b2a?style=for-the-badge&logo=vercel&logoColor=white" alt="Triki Radar en vivo"></a>
+  <a href="mailto:gabrielsolis8002@icloud.com"><img src="https://img.shields.io/badge/Escr%C3%ADbeme-correo-4a4a48?style=for-the-badge&logo=maildotru&logoColor=white" alt="Correo"></a>
 </p>
 
 ## 👋 Hola, soy Gabriel
@@ -60,12 +60,15 @@ Tienda de perfumes originales en **frasco completo o decant**: filtros por marca
 
 `Vite` `JavaScript` `Supabase` `GitHub Pages`
 
-### 🛠 [Este portafolio · Taller 3D](https://github.com/Trikis67/portafolio)
-Un taller en 3D con Three.js donde el scroll guía la cámara por **7 capítulos**, como las secciones de un periódico. Tiene **nueve mundos** (taller, cine, computadora 2000, hacker, oeste y más), cada uno con su intro, sus sonidos y su ropa para el perro del logo. Los proyectos se abren en un visor con **clips de cómo funcionan**. **[Visitarlo →](https://trikis.nl)**
+### 💧 [Este portafolio · Metal líquido](https://github.com/Trikis67/portafolio)
+Negro y cromo, con una **gota de metal líquido en 3D** que se deforma con el mouse y salpica al tocarla. La misma gota abre la página: cae, revienta y moja toda la pantalla mientras detrás aparece el sitio. Cada proyecto se abre en una **página completa con sus propios colores**, el CV se lee sin salir y hay un banner con música, una mascota de tinta y una terminal escondida. **[Visitarlo →](https://trikis.nl)**
 
-<p align="center"><img src="anim/portafolio.svg" alt="Animación de mi portafolio pasando por algunos de sus mundos: taller, cine, computadora, hacker y oeste" width="100%"></p>
+<table><tr>
+<td width="50%"><img src="img/portafolio-v4.webp" alt="Portada del portafolio con la gota de cromo en 3D"></td>
+<td width="50%"><img src="img/portafolio-caso.webp" alt="Página completa del proyecto Triki Radar dentro del portafolio"></td>
+</tr></table>
 
-`Three.js` `Vite` `JavaScript` `Web Audio`
+`Three.js` `GLSL` `Vite` `JavaScript` `GSAP` `Web Audio`
 
 ## 🧰 Stack
 
@@ -81,6 +84,7 @@ Un taller en 3D con Three.js donde el scroll guía la cámara por **7 capítulos
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
   <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js">
+  <img src="https://img.shields.io/badge/GLSL-5586A4?style=flat-square&logo=opengl&logoColor=white" alt="GLSL">
   <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron">
   <img src="https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white" alt="Tauri">
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
