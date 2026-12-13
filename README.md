@@ -18,9 +18,9 @@ Soy **Luis Gabriel Solís García**, estudiante de primer año de **Ingeniería 
 - 💬 **Hablemos:** en [trikis.nl](https://trikis.nl) o por [correo](mailto:gabrielsolis8002@icloud.com).
 
 <table align="center"><tr>
-<td width="33%" align="center"><img src="img/y-about.jpg" alt="Quién soy, en mi portafolio"><br><sub><b>Quién soy</b></sub></td>
-<td width="33%" align="center"><img src="img/y-formacion.jpg" alt="Mi formación en la USAC"><br><sub><b>Mi formación · USAC</b></sub></td>
-<td width="33%" align="center"><img src="img/y-mascota.jpg" alt="El perro de mi logo en 3D"><br><sub><b>El guardián de mi logo</b></sub></td>
+<td width="33%" align="center" valign="top"><img src="img/y-about.webp" alt="Quién soy, en mi portafolio"><br><sub><b>Quién soy</b></sub></td>
+<td width="33%" align="center" valign="top"><img src="img/y-formacion.webp" alt="Mi formación en la USAC"><br><sub><b>Mi formación · USAC</b></sub></td>
+<td width="33%" align="center" valign="top"><img src="img/y-mascota.webp" alt="El perro de mi logo en 3D"><br><sub><b>El guardián de mi logo</b></sub></td>
 </tr></table>
 
 ## 🛠 Lo que he construido
